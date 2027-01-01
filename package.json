@@ -1,0 +1,26 @@
+{
+  "name": "tramoya",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "iniciar": "node --no-warnings dist/servidor.mjs",
+    "construir": "tsc -p . && node construir.mjs",
+    "probar": "esbuild pruebas/motor.test.ts pruebas/tableros.test.ts pruebas/ia.test.ts --bundle --platform=node --format=esm --out-extension:.js=.mjs --outdir=dist/pruebas && node --test \"dist/pruebas/*.test.mjs\""
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@fontsource/atkinson-hyperlegible": "^6.0.0",
+    "@fontsource/bricolage-grotesque": "^6.0.2",
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2"
+  }
+}

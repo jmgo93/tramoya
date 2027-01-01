@@ -1,0 +1,9 @@
+import { build } from 'esbuild'; import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+await build({ entryPoints: ['src/servidor/servidor.ts'], outfile: 'dist/servidor.mjs', bundle: true, platform: 'node', target: 'node22', format: 'esm', external: ['node:*'], banner: { js: "import{createRequire as __r}from'node:module';const require=__r(import.meta.url);" }, logLevel: 'warning' });
+await build({ entryPoints: ['src/web/app.ts'], outfile: 'publico/app.js', bundle: true, minify: true, format: 'esm', target: ['es2022', 'safari16.4'], logLevel: 'warning' });
+// televisores: motores antiguos, sin módulos ni sintaxis nueva
+await build({ entryPoints: ['src/web/pantalla.ts'], outfile: 'publico/pantalla.js', bundle: true, minify: true, format: 'iife', target: ['chrome66'], logLevel: 'warning' });
+mkdirSync('publico/fuentes', { recursive: true });
+for (const [p, a] of [['bricolage-grotesque', '700-normal'], ['bricolage-grotesque', '800-normal'], ['atkinson-hyperlegible', '400-normal'], ['atkinson-hyperlegible', '400-italic'], ['atkinson-hyperlegible', '700-normal']]) cpSync(`node_modules/@fontsource/${p}/files/${p}-latin-${a}.woff2`, `publico/fuentes/${p}-${a}.woff2`);
+const caras = [['Bricolage', 'bricolage-grotesque', 700, 'normal'], ['Bricolage', 'bricolage-grotesque', 800, 'normal'], ['Atkinson', 'atkinson-hyperlegible', 400, 'normal'], ['Atkinson', 'atkinson-hyperlegible', 400, 'italic'], ['Atkinson', 'atkinson-hyperlegible', 700, 'normal']].map(([n, p, w, s]) => `@font-face{font-family:${n};font-weight:${w};font-style:${s};font-display:swap;src:url(/fuentes/${p}-${w}-${s}.woff2) format('woff2')}`).join('\n');
+for (const f of ['app', 'pantalla']) writeFileSync(`publico/${f}.css`, caras + '\n' + readFileSync('src/web/plano.css', 'utf8') + readFileSync(`src/web/${f}.css`, 'utf8'));
