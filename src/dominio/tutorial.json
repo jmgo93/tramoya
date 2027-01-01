@@ -1,0 +1,193 @@
+{
+ "mapa": {
+  "w": 2400,
+  "h": 2025,
+  "sitios": {
+   "Funicamp": [
+    0.7162,
+    0.5017
+   ],
+   "Encamp": [
+    0.5225,
+    0.4849
+   ],
+   "Museo Nacional de la Automòbil": [
+    0.2143,
+    0.7242
+   ],
+   "Santa Romà de les Bons": [
+    0.7127,
+    0.2293
+   ],
+   "Iglesia de Sant Miquel i Sant Joan de la Mosquera": [
+    0.4239,
+    0.5604
+   ],
+   "les Bons": [
+    0.5659,
+    0.2587
+   ],
+   "Torre dals Morus": [
+    0.7137,
+    0.1929
+   ],
+   "Borda del Tremat": [
+    0.5005,
+    0.594
+   ],
+   "La Solana Apartaments": [
+    0.7849,
+    0.6514
+   ],
+   "Sol y Muntanya": [
+    0.2298,
+    0.7295
+   ],
+   "Sol y Montanya": [
+    0.2223,
+    0.7345
+   ],
+   "La Flambada del raco": [
+    0.2692,
+    0.721
+   ],
+   "Farmacia D Encamp": [
+    0.2728,
+    0.7195
+   ],
+   "Ganja Bar Valira": [
+    0.2908,
+    0.7113
+   ],
+   "Ntrepans Freds i calents": [
+    0.3122,
+    0.6997
+   ],
+   "Bar Broques": [
+    0.2782,
+    0.7284
+   ],
+   "Restaurant Benito": [
+    0.2695,
+    0.7314
+   ],
+   "El Croco Grill": [
+    0.3227,
+    0.7046
+   ],
+   "Shusski Bar": [
+    0.3445,
+    0.681
+   ],
+   "Onix": [
+    0.0384,
+    0.7955
+   ],
+   "Comtes de Foix": [
+    0.0502,
+    0.7907
+   ],
+   "Restaurant La Pantera": [
+    0.3411,
+    0.6629
+   ],
+   "Bar El Cyrano": [
+    0.3442,
+    0.6572
+   ]
+  }
+ },
+ "campanero": {
+  "w": 1728,
+  "h": 1152,
+  "cols": 36,
+  "salas": [
+   {
+    "n": "Entrada",
+    "x": 0.4306,
+    "y": 0.7292
+   },
+   {
+    "n": "Despacho",
+    "x": 0.7083,
+    "y": 0.7292
+   },
+   {
+    "n": "Biblioteca",
+    "x": 0.1389,
+    "y": 0.7292
+   },
+   {
+    "n": "Galería",
+    "x": 0.875,
+    "y": 0.7292
+   },
+   {
+    "n": "Taller",
+    "x": 0.4861,
+    "y": 0.2917
+   },
+   {
+    "n": "Cuarto de invitados",
+    "x": 0.7083,
+    "y": 0.2917
+   },
+   {
+    "n": "Lavadero",
+    "x": 0.1944,
+    "y": 0.2917
+   },
+   {
+    "n": "Trastero",
+    "x": 0.875,
+    "y": 0.2917
+   }
+  ],
+  "tapa": {
+   "x": 0.7889,
+   "y": 0.0583,
+   "w": 0.1722,
+   "h": 0.4667
+  },
+  "oculta": "Trastero"
+ },
+ "gruta-plano": {
+  "w": 1728,
+  "h": 1152,
+  "cols": 36,
+  "salas": [
+   {
+    "n": "Boca",
+    "x": 0.1806,
+    "y": 0.6875
+   },
+   {
+    "n": "Galería",
+    "x": 0.2917,
+    "y": 0.4792
+   },
+   {
+    "n": "Sala alta",
+    "x": 0.4861,
+    "y": 0.6458
+   },
+   {
+    "n": "Charca",
+    "x": 0.6528,
+    "y": 0.8542
+   },
+   {
+    "n": "Chimenea",
+    "x": 0.7639,
+    "y": 0.7292
+   }
+  ],
+  "tapa": {
+   "x": 0.2611,
+   "y": 0.4333,
+   "w": 0.0611,
+   "h": 0.0917
+  },
+  "oculta": "Galería"
+ }
+}
